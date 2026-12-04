@@ -1,0 +1,111 @@
+
+{
+  "restaurants": [
+    {
+      "id": "101",
+      "name": "Biryani House",
+      "image": "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600",
+      "cuisine": "Indian, Biryani",
+      "rating": 4.5,
+      "time": "25-30 min"
+    },
+    {
+      "id": "102",
+      "name": "Pizza Corner",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600",
+      "cuisine": "Pizza, Italian",
+      "rating": 4.3,
+      "time": "30-35 min"
+    },
+    {
+      "id": "103",
+      "name": "Green Leaf Restaurant",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600",
+      "cuisine": "South Indian, Healthy",
+      "rating": 4.6,
+      "time": "20-25 min"
+    }
+  ],
+  "foods": [
+    {
+      "id": "1",
+      "restaurantId": "101",
+      "name": "Chicken Biryani",
+      "price": 180,
+      "type": "Non-Veg",
+      "image": "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600"
+    },
+    {
+      "id": "2",
+      "restaurantId": "101",
+      "name": "Mutton Biryani",
+      "price": 250,
+      "type": "Non-Veg",
+      "image": "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600"
+    },
+    {
+      "id": "3",
+      "restaurantId": "101",
+      "name": "Veg Biryani",
+      "price": 140,
+      "type": "Veg",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+    },
+    {
+      "id": "4",
+      "restaurantId": "102",
+      "name": "Margherita Pizza",
+      "price": 160,
+      "type": "Veg",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+    },
+    {
+      "id": "5",
+      "restaurantId": "102",
+      "name": "Chicken Pizza",
+      "price": 240,
+      "type": "Non-Veg",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+    },
+    {
+      "id": "6",
+      "restaurantId": "102",
+      "name": "Paneer Pizza",
+      "price": 210,
+      "type": "Veg",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+    },
+    {
+      "id": "7",
+      "restaurantId": "103",
+      "name": "Veg Meals",
+      "price": 120,
+      "type": "Veg",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+    },
+    {
+      "id": "8",
+      "restaurantId": "103",
+      "name": "Paneer Fried Rice",
+      "price": 170,
+      "type": "Veg",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+    },
+    {
+      "id": "9",
+      "restaurantId": "103",
+      "name": "Mushroom Noodles",
+      "price": 190,
+      "type": "Veg",
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600"
+    },
+    {
+      "id": "10",
+      "restaurantId": "103",
+      "name": "Chicken Fried Rice",
+      "price": 200,
+      "type": "Non-Veg",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+    }
+  ]
+}
