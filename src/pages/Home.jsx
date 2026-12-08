@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { getRestaurants } from "../api/data";
 import {
   Search,
   Star,
@@ -19,13 +20,7 @@ function Home() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:3000/restaurants")
-      .then((res) => {
-        if (!res.ok) {
-          throw new Error("Unable to fetch restaurants");
-        }
-        return res.json();
-      })
+    getRestaurants()
       .then((data) => {
         setRestaurants(Array.isArray(data) ? data : []);
       })
