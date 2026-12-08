@@ -1,17 +1,19 @@
 
 import { useEffect, useState } from "react";
+import { useParams } from "react-router-dom";
 import FoodCard from "../components/FoodCard";
 import { useCart } from "../context/CartContext";
+import { getFoods } from "../api/data";
 
 function RestaurantMenu() {
+  const { id } = useParams();
   const [foods, setFoods] = useState([]);
   const [loading, setLoading] = useState(true);
 
   const { addToCart } = useCart();
 
   useEffect(() => {
-    fetch("http://localhost:3000/foods")
-      .then((res) => res.json())
+    getFoods(id)
       .then((data) => {
         setFoods(data);
       })
@@ -19,7 +21,7 @@ function RestaurantMenu() {
         console.log("API Error:", error);
       })
       .finally(() => setLoading(false));
-  }, []);
+  }, [id]);
 
   if (loading) return <h2>Loading...</h2>;
 
