@@ -102,7 +102,6 @@ function Checkout() {
 
     setCart([]);
 
-    alert("Order placed successfully!");
     navigate(`/order-success/${order.id}`);
   };
 
@@ -230,7 +229,14 @@ function Checkout() {
 
               </div>
 
-              <p className="text-sm mt-2 text-green-600">
+              <p
+                role="status"
+                className={`text-sm mt-2 ${
+                  couponMessage.includes("applied")
+                    ? "text-green-600"
+                    : "text-red-600"
+                }`}
+              >
                 {couponMessage}
               </p>
 

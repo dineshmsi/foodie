@@ -49,6 +49,10 @@ function Navbar() {
             Explore Menu
           </Link>
 
+          <Link to="/orders" className="hover:text-[#d6b46a]">
+            My Orders
+          </Link>
+
           <Link
             to="/cart"
             className="relative flex items-center gap-2 hover:text-[#d6b46a]"
@@ -68,6 +72,8 @@ function Navbar() {
         <button
           className="md:hidden"
           onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={menuOpen}
         >
           {menuOpen ? <X size={28} /> : <Menu size={28} />}
         </button>
@@ -88,6 +94,10 @@ function Navbar() {
 
           <Link to="/foods" onClick={() => setMenuOpen(false)}>
             Explore Menu
+          </Link>
+
+          <Link to="/orders" onClick={() => setMenuOpen(false)}>
+            My Orders
           </Link>
 
           <Link to="/cart" onClick={() => setMenuOpen(false)}>
