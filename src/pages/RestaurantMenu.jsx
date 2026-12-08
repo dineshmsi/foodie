@@ -10,7 +10,7 @@ function RestaurantMenu() {
   const { addToCart } = useCart();
 
   useEffect(() => {
-    fetch("http://localhost:3000/foods")
+    fetch("http://foodie-axh3.onrender.com/foods")
       .then((res) => res.json())
       .then((data) => {
         setFoods(data);
