@@ -1,18 +1,19 @@
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
+function loadOrders() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("orders") || "[]");
+    return Array.isArray(saved) ? [...saved].reverse() : [];
+  } catch {
+    return [];
+  }
+}
+
 function OrderHistory() {
-  const [orders, setOrders] = useState([]);
+  const [orders] = useState(loadOrders);
   const navigate = useNavigate();
-
-  useEffect(() => {
-    const savedOrders = JSON.parse(
-      localStorage.getItem("orders") || "[]"
-    );
-
-    setOrders(savedOrders);
-  }, []);
 
   return (
     <div className="min-h-screen bg-gray-50 py-10">

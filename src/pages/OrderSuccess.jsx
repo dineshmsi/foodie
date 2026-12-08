@@ -1,25 +1,23 @@
 
-import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { CheckCircle } from "lucide-react";
+
+function findOrder(id) {
+  try {
+    const savedOrders = JSON.parse(localStorage.getItem("orders") || "[]");
+    return Array.isArray(savedOrders)
+      ? savedOrders.find((item) => String(item.id) === String(id))
+      : undefined;
+  } catch {
+    return undefined;
+  }
+}
 
 function OrderSuccess() {
   const { id } = useParams();
   const navigate = useNavigate();
 
-  const [order, setOrder] = useState(null);
-
-  useEffect(() => {
-    const savedOrders = JSON.parse(
-      localStorage.getItem("orders") || "[]"
-    );
-
-    const selectedOrder = savedOrders.find(
-      (item) => String(item.id) === String(id)
-    );
-
-    setOrder(selectedOrder);
-  }, [id]);
+  const order = findOrder(id);
 
   if (!order) {
     return (

@@ -198,8 +198,11 @@ function Home() {
                   <span>{restaurant.price || "Premium Menu"}</span>
                 </div>
 
-                <button onClick={() => navigate("/foods")}>
-                    Explore Menu
+                <button
+                  onClick={() => navigate(`/restaurant/${restaurant.id}`)}
+                  className="mt-5 w-full flex items-center justify-center gap-2 bg-black text-white py-3 rounded-lg font-semibold hover:bg-[#d6b46a] hover:text-black transition"
+                >
+                  Explore Menu
                   <ArrowRight size={18} />
                 </button>
               </div>
