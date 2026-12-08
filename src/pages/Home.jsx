@@ -19,7 +19,7 @@ function Home() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://foodie-axh3.onrender.com/restaurants")
+    fetch("https://foodie-axh3.onrender.com/restaurants")
       .then((res) => {
         if (!res.ok) {
           throw new Error("Unable to fetch restaurants");
