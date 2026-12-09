@@ -10,6 +10,7 @@ import OrderHistory from "./pages/OrderHistory";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import OrderSuccess from "./pages/OrderSuccess";
+import OrderTracking from "./pages/OrderTracking";
 
 import { CartProvider } from "./context/CartContext";
 
@@ -28,6 +29,7 @@ function App() {
           <Route path="/checkout" element={<Checkout />} />
           <Route path="/orders" element={<OrderHistory />} />
           <Route path="/order-success/:id" element={<OrderSuccess />} />
+          <Route path="/track-order" element={<OrderTracking />} />
         </Routes>
 
         <Footer />

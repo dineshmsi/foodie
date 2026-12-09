@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { CheckCircle } from "lucide-react";
+import { CheckCircle, Bike } from "lucide-react";
 
 function OrderSuccess() {
   const { id } = useParams();
@@ -107,9 +107,18 @@ function OrderSuccess() {
           </div>
         </div>
 
+        {/* Track Order Button */}
+        <button
+          onClick={() => navigate("/track-order")}
+          className="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-lg mt-6 font-bold flex items-center justify-center gap-2"
+        >
+          <Bike size={22} />
+          Track Your Order
+        </button>
+
         <button
           onClick={() => navigate("/")}
-          className="w-full bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-lg mt-8 font-bold"
+          className="w-full bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-lg mt-3 font-bold"
         >
           Back to Home
         </button>
